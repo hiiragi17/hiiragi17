@@ -57,6 +57,18 @@
 
 <a href="https://remote-diagnosis-app.vercel.app/"><img width="536" alt="○○なので、リモートします。" src="assets/app-remote-diagnosis.png" /></a>
 
+### クラゲ総選挙(推しのクラゲに1日3票、みんなの投票でセンターを決める投票サービス)
+
+🔗 https://jellyfish-election.vercel.app/
+
+<a href="https://jellyfish-election.vercel.app/"><img width="536" alt="クラゲ総選挙" src="assets/app-jellyfish-election.jpg" /></a>
+
+### ブラック企業からの脱出(あなたの選択で結末が変わる、ブラック企業から脱出するノベルゲーム)
+
+🔗 https://black-escape.vercel.app/
+
+<a href="https://black-escape.vercel.app/"><img width="536" alt="ブラック企業からの脱出" src="assets/app-black-escape.jpg" /></a>
+
 ## 📊 **GitHub Analytics**
 
 <div align="center">
